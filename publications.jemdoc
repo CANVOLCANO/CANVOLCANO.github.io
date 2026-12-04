@@ -4,6 +4,10 @@
 (* indicates equal contribution)
 
 === Preprints
+- Best-of-both-worlds Proximal Policy Optimization for Heavy-tailed Markov Decision Processes. \[[https://canvolcano.github.io/files/bobw-ht-mdp-1201.pdf PDF]\] \n
+*Canzhe Zhao*, Shinji Ito, Fang Kong, Jinhang Zuo, Vincent Y. F. Tan. \n
+Preprint, 2026.
+
 - Best-of-Both-Worlds FTRL for Linear Bandits: The Interplay of Information Acquisition, Corruption, and Geometry. \[[https://arxiv.org/abs/2611.01299 arXiv]\] \[[files\IA-FTRL-slides.pdf slides]\] \n
 *Canzhe Zhao*, Vincent Y. F. Tan. \n
 Under review, 2026.
