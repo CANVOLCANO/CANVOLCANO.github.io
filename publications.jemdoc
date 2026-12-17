@@ -4,20 +4,21 @@
 (* indicates equal contribution)
 
 === Preprints
-- Best-of-both-worlds Proximal Policy Optimization for Heavy-tailed Markov Decision Processes. \[[https://canvolcano.github.io/files/bobw-ht-mdp-1201.pdf PDF]\] \n
-*Canzhe Zhao*, Shinji Ito, Fang Kong, Jinhang Zuo, Vincent Y. F. Tan. \n
-Preprint, 2026.
-
 - Best-of-Both-Worlds FTRL for Linear Bandits: The Interplay of Information Acquisition, Corruption, and Geometry. \[[https://arxiv.org/abs/2611.01299 arXiv]\] \[[files\IA-FTRL-slides.pdf slides]\] \n
 *Canzhe Zhao*, Vincent Y. F. Tan. \n
 Under review, 2026.
 
 === Journal Articles
-- Heavy-Tailed Linear Bandits: Adversarial Robustness, Best-of-Both-Worlds, and Beyond. \[[https://arxiv.org/abs/2508.13679 arXiv]\] \n
+- Heavy-Tailed Linear Bandits: Adversarial Robustness, Best-of-Both-Worlds, and Beyond. \[[https://www.jmlr.org/papers/v27/25-2141.html JMLR]\] \n
 *Canzhe Zhao*\*, Shinji Ito\*, Shuai Li. \n
-JMLR (forthcoming).
+JMLR, 2026.
 
 === Conference Papers
+==== 2027
+- Best-of-both-worlds Proximal Policy Optimization for Heavy-tailed Markov Decision Processes. \[[https://canvolcano.github.io/files/bobw-ht-mdp-1201.pdf PDF]\] \n
+*Canzhe Zhao*, Shinji Ito, Fang Kong, Jinhang Zuo, Vincent Y. F. Tan. \n
+ICLR, 2027.
+
 ==== 2026
 - Improved Sample Complexity for Markov Games via Variance-Aware Bandit Learning. \n
 Hanbin Zhou\*, *Canzhe Zhao*\*, Shuai Li. \n
